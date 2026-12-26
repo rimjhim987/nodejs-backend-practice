@@ -2,7 +2,7 @@ const mongoose = require('mongoose');
 
 async function connectDB() {
     //connec surver to db
-    await mongoose.connect("mongodb+srv://node:Mw5JHRl5sjX7IEmR@node-practice.xoex328.mongodb.net/halley");
+    await mongoose.connect(process.env.MONGO_URI);
 
     console.log('Connected to MongoDB');
 
